@@ -145,7 +145,9 @@ body.risen #bookShadow{transform:translate(var(--bx,0px),var(--by,40px)) scale(1
     radial-gradient(circle at 75% 75%, rgba(229,150,170,.35) 0 2px, transparent 3px) 0 0/34px 34px,
     linear-gradient(135deg,#fbefe6,#f6e1d6);
   display:flex;align-items:flex-end;justify-content:center}
-.madewith{font-family:"Great Vibes","Brush Script MT",cursive;font-size:30px;color:#b98a74;margin-bottom:40px}
+.madewithwrap{text-align:center;margin-bottom:34px}
+.madewith{font-family:"Great Vibes","Brush Script MT",cursive;font-size:30px;color:#b98a74}
+.wantbaby{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:18px;color:#a0705a;margin-top:2px}
 
 .leaf{position:absolute;inset:0;transform-origin:0 50%;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;
   transition:transform .95s var(--ease-book)}
