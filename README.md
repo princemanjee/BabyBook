@@ -2,7 +2,7 @@
 
 A small animated story book. A navy hardcover rests on a nursery table beside a baby bottle, a rattle and a pacifier. It lifts off the table, opens, and flips through one picture per page.
 
-Live site: https://princemanjee.github.io/BabyBook/
+Live site: https://cv.princerehman.com/BabyBook/
 
 ## Run locally
 
